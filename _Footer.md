@@ -1,0 +1,1 @@
+© 2015 C. David Swindell, All Rights Reserved
