@@ -1,1 +1,13 @@
-Builtin Operators and Functions
+TMS provides over 250 general math, comparison, logical, trigonometric, statistical, and regression functions, including:
+* **Operators**: +, -, *, /, ^ (power) and % (modulo)
+* **Comparison**: =, !=, >, <, >=, <=, and isNull
+* **Logical**: &&, ||, IF, XOR, and NOT
+* **Builtin**: row index, column index, pi, e
+* **String**: len, toLower, toUpper, reverse, toString, toNumber, + (concatenation), - (remove trailing instance), * (duplicate n times)
+* **General Math** (from `java.lang.math`): abs, sqrt, cbrt, exp, ln, log10, sign, frac, floor, ceil, round, neg, fact, random, randomInt, nPr, nCr
+* **General Math** (from `Apache Math Commons`): isPrime, nextPrime, primeFactors, powerOfTwo, gcd, lcd, hypo
+* **Trigonometric** (from `java.lang.math`): sin, cos, tan, asin, acos, atan, sinD, cosD, tanD, asinD, acosD, atanD, sinh, cosh, tanh, toDegrees, toRadians
+* **Statistics**: sum, sumOfSquares, sumOfSquaresDeviates, mean, median, mode, stDev (sample), stDev (population), variance (sample), variance (population), count, min, max, range, skewness, kurtosis, firstQuartile, thirdQuartile, pValue, tValue, tTest, twoSamplePValue, twoSampleTValue, twoSampleTTest, chiSquaredTest
+* **Transformations**: meanCenter, normalize, scale
+* **Regressions**: linearSlope, linearIntercept, linearR2, computeX, computeY
+* **Distributions** (from `Apache Math Commons`): normal, student t, exponential, chi squared
