@@ -46,6 +46,6 @@ software developed by BBN under contract to the NIH in the 1980's. Prophet provi
 That said, some of the concepts Prophet brought to the table, like table-based application development, interactive data analysis, make graph from table capability, real-time summary statistics, programatic extensibility, and modeling of real-world objects (like molecules), were groundbreaking.
 
 ### Acknowledgements
-I would like to thank [Harold Perry](http://www.linkedin.com/pub/harold-perry/0/341/9a5) and the folks behind the [NIH Prophet project](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC338184/) for providing me with the inspiration for the concept of `derived columns` and the overall paradigm of table-based applications. 
+I would like to thank [Harold Perry](http://www.linkedin.com/pub/harold-perry/0/341/9a5), who introduced me to the Prophet project and remains a dear friend, and the folks behind the [NIH Prophet project](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC338184/) for providing me with the inspiration for the concept of `derived columns` and the overall paradigm of table-based applications. 
 
 I'd also like to thank [Bill Poitras](http://www.linkedin.com/pub/william-poitras/18/3b8/b20) and [Rick Giaimo](https://www.linkedin.com/in/richardgiaimo) for their help and development assistance at Molecular Simulations (now [BIOVIA](http://accelrys.com)) where the original TMS software was designed and implemented. Those days and the software we produced continue to represent some of the highlights of my professional career.
