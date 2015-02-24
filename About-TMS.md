@@ -12,6 +12,11 @@ TMS differs from spreadsheets in several important ways:
 * Formulas (derivations) can be assigned to specific columns and/or rows, as well as to specific cells; whenever cells are modified that affect the column (row) derivation, the appropriate cells in the column (row) are recalculated as well,
 * Table cells can contain any valid Java class instance, including those defined by your JDK, as well as any custom classes your application provides,
 * New functions can be registered with TMS to operate on custom datatypes, and you can reference these functions column, row, and cell derivations,
+* Functions can execute asynchronously and post results to the table when complete; cells that are dependent on such asynchronous calculations are put into a _pending_ state,
+* Derivations that refer to pending cells will suspend until they are able to proceed (all pending cells are resolved),
+* Event listeners are supported and can be registered on tables, rows, columns, and cells
+
+ state
 
 
 
