@@ -27,6 +27,8 @@ Over 250 general math, comparison, logical, trigonometric, statistical, and regr
 * Operators: +, -, *, /, ^ (power) and % (modulo)
 * Comparison: =, !=, >, <, >=, <=, and isNull
 * Logical: &&, ||, IF, XOR, and NOT
+* Builtin: row index, column index, pi, e
+* String: len, toLower, toUpper, reverse, toString, toNumber, + (concatenation), - (remove trailing instance), * (duplicate n times)
 * General Math (from `java.lang.math`): abs, sqrt, cbrt, exp, ln, log10, sign, frac, floor, ceil, round, neg, fact, random, randomInt, nPr, nCr
 * General Math (from `Apache Math Commons`): isPrime, nextPrime, primeFactors, powerOfTwo, gcd, lcd, hypo
 * Trigonometric (from `java.lang.math`): sin, cos, tan, asin, acos, atan, sinD, cosD, tanD, asinD, acosD, atanD, sinh, cosh, tanh, toDegrees, toRadians
