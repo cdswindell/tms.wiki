@@ -5,7 +5,7 @@ The TMS data structures are performant, and the project uses test-driven develop
 ### Why?
 The C implementation of TMS was used to build several successful _table-based applications_ at Molecular Simulations during the mid '90s. These included the QSAR Workbench, the Cerius<sup>2</sup> Small Molecule workbench, and the overall Cerius<sup>2</sup> life science and material science platforms.
 
-Table-based applications are those where the end user (**_not_** the developer!) needs to perform a series of analyses over a set of data interactively. The _exact_ analysis that will be performed at any given time isn't always known until the user begins to interactively _look_ at the data. To support _ad-hoc_ analyses, tools are needed that easily allow data to be transformed (scaled, normalized, massaged, etc.) and partitioned in real time. 
+Table-based applications are those where the end user (**_not_** the developer!) needs to perform a series of analyses over a set of data interactively. The _exact_ analysis that will be performed at any given time isn't always known until the user begins to interactively _look_ at the data. To support _ad-hoc_ analyses, tools are needed that easily allow data to be derived from the objects themselves, and for that data to be transformed (scaled, normalized, massaged, etc.) and partitioned in real time. 
 
 Applications like Microsoft Excel provide just such tools for numeric data, and business intelligence (BI) folks have become big users of such tools. However, the same need exists across all sorts of problem domains, but the data representation capabilities of Excel can't begin to handle complex, real-world objects like molecules, geometric shapes, electronic signals, etc.
 
