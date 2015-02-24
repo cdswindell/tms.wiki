@@ -1,4 +1,4 @@
-Welcome to **TMS** - the open-source, what-if analysis and table management framework. 
+Welcome to **TMS** - the open-source, what-if analysis and table management framework that adds enhanced enhanced spreadsheet behavior to your applications. Table cells can contain any valid Java class instance, and functions of your own design can be registered, allowing columns, rows, **and** cells to be calculated using your custom algorithms. Functions can operate synchronously or asynchronously.
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) 
 the TMS project. If this is your first time hearing about TMS, we recommend starting with the [[About TMS]] link below.
