@@ -16,9 +16,6 @@ TMS differs from spreadsheets in several important ways:
 * Derivations that refer to pending cells will suspend until they are able to proceed (all pending cells are resolved),
 * Event listeners are supported and can be registered on tables, rows, columns, and cells
 
- state
-
-
 
 ### History
 TMS is a complete Java port of the TMS Tables subsystem that was a key engine in the Molecular Simulations Ceris<sup>2</sup> Molecular Modeling, and [QSAR Workbench](http://accelrys.com/products/qsar-workbench/index.html) software. 
