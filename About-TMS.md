@@ -2,6 +2,12 @@ TMS, the **T**able **M**anagement **S**ystem, is a Java subsystem to efficiently
 
 The TMS data structures are performant, and the project uses test-driven development to provide quality and code coverage. A rich API is provided that allows developers to easily and quickly integrate TMS into their applications. Full Javadoc and source are provided (_Javadoc is currently under development_).
 
+### Why?
+The C implementation of TMS was used to build several successful _table-based applications_ at Molecular Simulations during the mid '90s. These included the QSAR Workbench, the Cerius<sup>2</sup> Small Molecule workbench, and the overall Cerius<sup>2</sup> life science and material science platforms.
+
+Table-based applications are those where the end user (**_not_** the developer!) needs to perform a series of analyses over a set of data interactively. The _exact_ analysis that will be performed at any given time isn't always known until the user begins to interactively _look_ at the data. To support _ad-hoc_ analyses, tools are needed that easily allow data to be transformed (scaled, normalized, massaged, etc.) and partitioned in real time
+
+### Comparison to Spreadsheet Software
 TMS shares many features with popular spreadsheet applications, like Microsoft Excel, including:
 * Cell-oriented
 * Has rows, columns, and multiple sheets,
