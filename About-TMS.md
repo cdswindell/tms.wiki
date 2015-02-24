@@ -16,6 +16,8 @@ TMS differs from spreadsheets in several important ways:
 * New functions can be registered with TMS to operate on custom datatypes, and you can reference these functions column, row, and cell derivations,
 * Functions can execute asynchronously and post results to the table when complete; cells that are dependent on such asynchronous calculations are put into a _pending_ state,
 * Derivations that refer to pending cells will suspend until they are able to proceed (all pending cells are resolved),
+* Cells can be constrained to specific data-types
+* Cell validators (and transformers) can be defined to help ensure data integrity
 * Event listeners are supported and can be registered on tables, rows, columns, and cells
 
 
