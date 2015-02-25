@@ -8,3 +8,14 @@ connect with us via Skype, Github, or Email.
 * [[Github Issues|https://github.com/cdswindell/tms/issues]] - report bugs and make feature requests
 * Chat with us on Skype or Email, see our [[Contact|Talk to us]] page for details
 * [[TMS wiki|https://github.com/cdswindell/tms/wiki]] - fork it to contribute tips, use cases, and documentation
+
+## Current Status
+Check here to see the current development status and where resources are being focused. This information will be updated as appropriate.
+
+Work began on the Java implementation of TMS in early November, 2014. It was "released" as a public Github project on February 24, 2015. Initial functionality includes:
+* Complete APIs to create and manipulate Table Contexts, Tables, Rows, Columns, Subsets, Derivations, Table Cell validators and transformers, and Event Listeners
+* Rich library of math, trigonometric, statistic, and distribution functions, as well as data transformation and linear regression support (click here for an expanded list).
+* Configurable thread pools in which pending derivations can execute, and listeners are fed events
+* APIs to create and register new table operators and to overload existing operators to support derivations on custom Java datatypes
+
+## Future Development Plans
