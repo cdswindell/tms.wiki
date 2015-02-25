@@ -1,4 +1,4 @@
-[[Javadoc|https://github.com/cdswindell/tms/blob/master/src/doc/index.html]]
+
 _Documentation is currently under development. Check back later for:_
 * System design and architecture
 * Complete Javadoc on all TMS APIs
