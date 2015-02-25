@@ -2,7 +2,7 @@ TMS, the **T**able **M**anagement **S**ystem, is a Java subsystem to efficiently
 
 The TMS data structures are performant, and the project uses test-driven development to provide quality and code coverage. A rich API is provided that allows developers to easily and quickly integrate TMS into their applications. Full Javadoc and source are provided (_Javadoc is currently under development_).
 
-### Why?
+## Why?
 The C implementation of TMS was used to build several successful _table-based applications_ at Molecular Simulations during the mid '90s. These included the QSAR Workbench, the Cerius<sup>2</sup> Small Molecule workbench, and the overall Cerius<sup>2</sup> life science and material science platforms.
 
 Table-based applications are those where the end user (**_not_** the developer!) needs to perform a series of analyses over a set of data interactively. The _exact_ analysis that will be performed at any given time isn't always known until the user begins to interactively _look_ at the data. To support _ad-hoc_ analyses, tools are needed that easily allow data to be derived from the objects themselves, and for that data to be transformed (scaled, normalized, massaged, etc.) and partitioned in real time. 
@@ -11,7 +11,7 @@ Applications like Microsoft Excel provide just such tools for numeric data, and 
 
 TMS provides developers with a framework to provide _ad-hoc_ analytics to the complex objects in their world. For example, the MSI QSAR application allowed researchers to easily build a table of molecules, then add columns of computations derived from those molecular structures. The familiar spreadsheet paradigm provided our end users with a simple environment to pick and choose the calculations they performed and to use standard numeric analyses tools (statistics, simple math, etc.) to gain information and insight from the results.
 
-### Comparison to Spreadsheet Software
+## Comparison to Spreadsheet Software
 TMS shares many features with popular spreadsheet applications, like Microsoft Excel, including:
 * Cell-oriented
 * Has rows, columns, and multiple sheets,
@@ -35,8 +35,7 @@ TMS differs from spreadsheets in several important ways:
 
 Over 250 general math, comparison, logical, trigonometric, statistical, and regression functions are provided; click [[here|Builtin Operators & Functions]] for the complete list. Note that new operators and functions are added on a frequent basis.
 
-
-### History
+## History
 TMS is a java rewrite and object-oriented expansion of the C-based TMS Tables subsystem that was a key engine in the Molecular Simulations Ceris<sup>2</sup> Molecular Modeling, and [QSAR Workbench](http://accelrys.com/products/qsar-workbench/index.html) software. It provided a framework to develop several table-based applications that generated millions of dollars of revenue for the company, and provided the key data structures used to manage the atoms and bonds tables for molecule objects.
 
 Going further back in time, the TMS work at MSI was based on the 
@@ -45,7 +44,7 @@ software developed by BBN under contract to the NIH in the 1980's. Prophet provi
 
 That said, some of the concepts Prophet brought to the table, like table-based application development, interactive data analysis, make graph from table capability, real-time summary statistics, programatic extensibility, and modeling of real-world objects (like molecules), were groundbreaking.
 
-### Acknowledgements
+## Acknowledgements
 I would like to thank [Harold Perry](http://www.linkedin.com/pub/harold-perry/0/341/9a5), who introduced me to the Prophet project and remains a dear friend, and the folks behind the [NIH Prophet project](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC338184/) for providing me with the inspiration for the concept of `derived columns` and the overall paradigm of table-based applications. 
 
 I'd also like to thank [Bill Poitras](http://www.linkedin.com/pub/william-poitras/18/3b8/b20) and [Rick Giaimo](https://www.linkedin.com/in/richardgiaimo) for their help and development assistance at Molecular Simulations (now [BIOVIA](http://accelrys.com)) where the original TMS software was designed and implemented. Those days and the software we produced continue to represent some of the highlights of my professional career.
