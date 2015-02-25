@@ -1,4 +1,4 @@
-Projects & Community
+The TMS software is being released to the open source community to help others build powerful table-based applications. We are proud to help develop tools and frameworks that allow others to focus on their application content and building software to help real people to real work.
 
 ## Contributing
 To get involved, share your ideas, and collaborate with us, head to our [[Contact|Talk to us]] page and 
