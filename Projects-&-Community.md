@@ -23,3 +23,9 @@ There are three major development goals for the near term:
 * Develop complete Javadoc for all existing APIs
 * Develop basic persistence APIs to allow tables to be read from and saved to disk
 * Implement support for _hybrid tables_; tables where some data is stored in an RDBMS (such as MySQL) and others via TMS structures, but where derivations can be added to reference data of either type
+
+Longer-term development goals include:
+* Basic GUI/Visualizer to help demonstrate functionality
+* Interface to `JasperReports` or other PDF/report generation software
+* Import/export to Excel (including support for derivations) and CVS files
+* RESTfull APIs to support web server integration and interaction
