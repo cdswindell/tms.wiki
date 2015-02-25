@@ -1,4 +1,4 @@
-Documentation is currently under development. Check back later for:
+_Documentation is currently under development. Check back later for:_
 * Complete Javadoc on all TMS APIs
 * Documentation on all implemented operators and functions available for use in column, row, and cell derivations (click [[here|Builtin Operators & Functions]] for a list of currently implemented operators and functions)
 * Documentation on how to add your own operators and functions
