@@ -1,3 +1,4 @@
+[Javadoc](http://cdswindell.github.io/tms/doc/)
 
 _Documentation is currently under development. Check back later for:_
 * System design and architecture
