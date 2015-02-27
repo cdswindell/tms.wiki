@@ -20,7 +20,7 @@ Work began on the Java implementation of TMS in early November, 2014. It was "re
 
 ## Future Development Plans
 There are three major development goals for the near term:
-* Develop complete Javadoc for all existing APIs
+* Develop complete [Javadoc](http://cdswindell.github.io/tms/doc/) for all existing APIs
 * Develop basic persistence APIs to allow tables to be read from and saved to disk
 * Implement support for _hybrid tables_; tables where some data is stored in an RDBMS (such as MySQL) and others via TMS structures, but where derivations can be added to reference data of either type
 
