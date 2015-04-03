@@ -27,6 +27,7 @@ TMS differs from spreadsheets in several important ways:
 * New functions can be registered (`Operator`) with TMS to operate on custom datatypes, and you can reference these functions column, row, and cell derivations,
 * Functions can execute asynchronously and post results to the table when complete; cells that are dependent on such asynchronous calculations are put into a _pending_ state,
 * Derivations that refer to pending cells will suspend until they are able to proceed (all pending cells are resolved),
+* Support for _hybrid tables_, where DBMS data and _ad-hoc_ derivations can be combined
 * The numeric precision (number of significant digits) for derivation results can be specified
 * Supports custom row and column sorting (`Comparator<Cell>`)
 * Cells can be constrained to specific data-types
