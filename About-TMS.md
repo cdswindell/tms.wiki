@@ -15,26 +15,26 @@ TMS provides developers with a framework to provide _ad-hoc_ analytics to the co
 
 ## Comparison to Spreadsheet Software
 TMS shares many features with popular spreadsheet applications, like Microsoft Excel, including:
-* Cell-oriented
+* Cell-oriented,
 * Has rows, columns, and multiple sheets,
 * Table cells in the same row or column can contain different types of data (e.g., A1 is a number, B1 is a String), as well as can contain the result of a calculation (known as a _Derivation_ in TMS),
 * Row, column, and cell formulas automatically recalculate when the data (table cells) on which they depend change,
-* Supports grouping operations on rows, columns, cells, non-contiguous regions
-* Entering a new value into a cell replaces its current contents and removes any associated formulas, if present
-* Sortable
+* Supports grouping operations on rows, columns, cells, non-contiguous regions,
+* Entering a new value into a cell replaces its current contents and removes any associated formulas, if present,
+* Sortable.
 
 TMS differs from spreadsheets in several important ways:
-* Table cells can contain any valid Java class instance, including those defined by your JDK, as well as any custom classes your application provides,
+* Table cells can contain any valid Java class instance, including those defined by the Java JDK, as well as any custom classes your application provides,
 * Formulas (derivations) can be assigned to specific columns and/or rows, as well as to specific cells; whenever cells are modified that affect the column (row) derivation, the appropriate cells in the column (row) are recalculated as well,
 * New functions can be registered (`Operator`) with TMS to operate on custom datatypes, and you can reference these functions column, row, and cell derivations,
 * Functions can execute asynchronously and post results to the table when complete; cells that are dependent on such asynchronous calculations are put into a _pending_ state,
 * Derivations that refer to pending cells will suspend until they are able to proceed (all pending cells are resolved),
-* Support for _hybrid tables_, where DBMS data and _ad-hoc_ derivations can be combined
-* The numeric precision (number of significant digits) for derivation results can be specified
-* Supports custom row and column sorting (`Comparator<Cell>`)
-* Cells can be constrained to specific data-types
-* Cell validators (and transformers) can be defined to help ensure data integrity
-* Event listeners are supported and can be registered on tables, rows, columns, and cells
+* Support for _hybrid tables_, where DBMS data and _ad-hoc_ derivations can be combined,
+* The numeric precision (number of significant digits) for derivation results can be specified,
+* Supports custom row and column sorting (`Comparator<Cell>`),
+* Cells can be constrained to specific data-types,
+* Cell validators (and transformers) can be defined to help ensure data integrity,
+* Event listeners are supported and can be registered on tables, rows, columns, and cells.
 
 Over 250 general math, comparison, logical, trigonometric, statistical, and regression functions are provided; click [[here|Builtin Operators & Functions]] for the complete list. Note that new operators and functions are added on a frequent basis.
 
