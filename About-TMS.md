@@ -18,7 +18,7 @@ TMS shares many features with popular spreadsheet applications, like Microsoft E
 * Cell-oriented
 * Has rows, columns, and multiple sheets,
 * Table cells in the same row or column can contain different types of data (e.g., A1 is a number, B1 is a String), as well as can contain the result of a calculation (known as a _Derivation_ in TMS),
-* Cell formulas automatically recalculate when the data (table cells) on which they depend changes
+* Row, column, and cell formulas automatically recalculate when the data (table cells) on which they depend change,
 * Supports grouping operations on rows, columns, cells, non-contiguous regions
 * Entering a new value into a cell replaces its current contents and removes any associated formulas, if present
 * Sortable
