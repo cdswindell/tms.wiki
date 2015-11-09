@@ -1,4 +1,4 @@
-Javadoc for the TMS APIs can be found [here](http://cdswindell.github.io/tms/doc/). This is a work in progress, and more Javadoc is coming online weekly.
+Javadoc for the TMS APIs can be found [here](http://cdswindell.github.io/tms/doc/). This is a work in progress, and more Javadoc is coming online all the time.
 
 _Documentation is currently under development. Check back later for:_
 * System design and architecture
