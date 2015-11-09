@@ -50,7 +50,6 @@ See the [Javadoc](http://cdswindell.github.io/tms/doc/org/tms/api/factories/Tabl
 
 Work began on the Java implementation of TMS in early November, 2014. It was "released" as a public Github project on February 24, 2015. Initial functionality includes:
 * Complete APIs to create and manipulate Table Contexts, Tables, Rows, Columns, Subsets, Derivations, Table Cell validators and transformers, and Event Listeners
-* Support for _hybrid tables_, where data managed in an RDBMS and standard TMS derived rows and columns are integrated, allowing _ad-hoc_ analysis of DBMS data 
 * Rich library of math, trigonometric, statistic, and distribution functions, as well as data transformation and linear regression support (click [[here|Builtin Operators & Functions]] for an expanded list).
 * Configurable thread pools in which pending derivations can execute, and listeners are fed events
 * APIs to create and register new table operators and to overload existing operators to support derivations on custom Java datatypes
