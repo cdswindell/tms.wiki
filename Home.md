@@ -8,7 +8,7 @@ the TMS project. If this is your first time hearing about TMS, we recommend star
 |:------:|:-----------:|:--------------:|
 |![Help](https://cloud.githubusercontent.com/assets/9936740/6353725/11275e58-bc19-11e4-8ceb-5c726553e570.png)|![Users](https://cloud.githubusercontent.com/assets/9936740/6353742/29791532-bc19-11e4-9843-b7377c7c1cf9.png)|![Tools](https://cloud.githubusercontent.com/assets/9936740/6353730/1c200f26-bc19-11e4-8ecf-7cdf520864bf.png)|
 |[[About TMS]]|[[Projects & Community]]|[[Documentation]]|
-|<p align="left">Introducing TMS - why we built it and what it does|<p align="left">About the open-source project, our community and how to contribute|<p align="left">[Javadoc](http://cdswindell.github.io/tms/doc/) and technical docs on the TMS architecture and its components
+|<p align="left">Introducing TMS - why we built it and what it does|<p align="left">About the open-source project, recent updates, and how to contribute|<p align="left">[Javadoc](http://cdswindell.github.io/tms/doc/) and technical docs on the TMS architecture and its components
 
 ## Questions or need help?
 Check out our [[Talk to us]] page for different ways of getting in touch.
