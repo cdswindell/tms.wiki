@@ -13,7 +13,35 @@ connect with us via Skype, Github, or Email.
 Check here to see the current development status and where resources are being focused. This information will be updated as appropriate.
 
 ***
+In November, 2015, support was added for reading and writing tables to disk (and to/from OutputStream/InputStream). Also, support for XML import/export was added.
+***
+Also in October, 2015, Groovy support was added. It is now possible to code TMS functions as Groovy classes and use them as operators in TMS derivations. See the [TableContext Javadoc](http://cdswindell.github.io/tms/doc/index.html?org/tms/api/TableContext.html) for specifics on the supported operations.
 
+You can also use Groovy to define cell validators and transformers. This allows you to specify data validation and transformation logic in Groovy.
+***
+In October, 2015, support was added to import and export Microsoft Excel files. Based on the [Apache POI Project](https://poi.apache.org) this powerful addition allows complete Excel workbooks to be imported into TMS, with separate sheets imported as discrete tables, and individual tables as well as all tables in a table context to be exported to an Excel workbook. Thanks to POI, support for both XLSX (modern Excel) as well as XLS (legacy Excel) was  implemented.
+
+The Excel integration includes support for mapping Excel functions to TMS functions, and visa versa. This means that when you import a workbook into TMS, or export a table/table context to Excel, derivations and formulas are also transferred (and translated). 
+
+At present, over 100 Excel functions are mapped to TMS, and visa versa. This includes:
+* basic math functions (pow, sqrt, etc.)
+* trig functions
+* basic stat functions (mean, median, skew, etc.)
+* string/text functions
+* logic functions (if, isError, IsText, etc.)
+* time value of money functions
+
+Future work will also provide support for several Excel distributions.
+
+***
+In September, 2015, [Jasper Reports](http://community.jaspersoft.com/project/jasperreports-library) was integrated. At this point, tables can be exported to:
+*  PDF
+*  HTML
+*  Microsoft Word DOC and RTF files
+
+Support was also added to import and export table data from/to CSV files, thanks to [Apache Commons CSV](https://commons.apache.org/proper/commons-csv/).
+
+***
 In April, 2015, support was added for _hybrid tables_. Hybrid tables allow data in a relational database to be "enhanced" by adding derived rows and columns, outside of the DBMS. The developer needs only provide a JDBC-style connection string and am SQL query to retrieve data. The resultant result set is used as the base for the TMS table, after which, additional rows and columns can be added through the regular APIs. 
 
 See the [Javadoc](http://cdswindell.github.io/tms/doc/org/tms/api/factories/TableFactory.html) on the DBMS Table Creation factory methods for the APIs to create hybrid tables.
@@ -31,10 +59,9 @@ Work began on the Java implementation of TMS in early November, 2014. It was "re
 ## Future Development Plans
 There are three major development goals for the near term:
 * Develop complete [Javadoc](http://cdswindell.github.io/tms/doc/) for all existing APIs
-* Develop basic persistence APIs to allow tables to be read from and saved to disk
 * Basic GUI/Visualizer to help demonstrate functionality
+* Basic Web Server functionality to simplify inclusion in SaaS applications
 
 Longer-term development goals include:
-* Interface to `JasperReports` or other PDF/report generation software
-* Import/export to Excel (including support for derivations) and CVS files
 * RESTfull APIs to support web server integration and interaction
+* Develop support for polling operators that periodically refresh
