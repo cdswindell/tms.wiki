@@ -13,7 +13,13 @@ connect with us via Skype, Github, or Email.
 Check here to see the current development status and where resources are being focused. This information will be updated as appropriate.
 
 ***
-In November, 2015, support was added for reading and writing tables to disk (and to/from OutputStream/InputStream). Also, support for XML import/export was added.
+In November, 2015, support was added for RESTful web service consuming operators. The abstract class `RestConsumerOp` was added that contain support for submitting REST API requests and parsing the resulting JSON return values.
+
+As an example, `StockTickerOp`, which is in `org.ms.api.utils`, implements a stock ticker operator which uses the Google Finance RESTful API `http://finance.google.com/finance/info`. This allows a user to set a column derivation to `ticker(col 1)`. The response is to fill the derived column with the current stock prices for the ticker symbols found in `col 1`.
+
+A unit test was added that extends `RestConsumerOp` to create an operator to convert currency values from one country to another. The operator uses web services provided by [Currency Layer](https://currencylayer.com), allowing a derivation like `curConvert('USA', 'EUR', col 1)` to perform currency conversions on the amounts in `col 1` from USD to the Euro.
+***
+In November, 2015, support was added for reading and writing tables to disk (and to/from `OutputStream`/`InputStream`). Also, support for `XML` import/export was added.
 ***
 Also in October, 2015, Groovy support was added. It is now possible to code TMS functions as Groovy classes and use them as operators in TMS derivations. See the [TableContext Javadoc](http://cdswindell.github.io/tms/doc/index.html?org/tms/api/TableContext.html) for specifics on the supported operations.
 
