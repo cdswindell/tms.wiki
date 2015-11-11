@@ -68,5 +68,4 @@ There are three major development goals for the near term:
 * Basic Web Server functionality to simplify inclusion in SaaS applications
 
 Longer-term development goals include:
-* RESTfull APIs to support web server integration and interaction
 * Develop support for polling operators that periodically refresh
