@@ -13,7 +13,8 @@ connect with us via Skype, Github, or Email.
 Check here to see the current development status and where resources are being focused. This information will be updated as appropriate.
 
 ***
-In November, 2015, support was added for RESTful web service consuming operators. The abstract class `RestConsumerOp` was added that contain support for submitting REST API requests and parsing the resulting JSON return values.
+In November, 2015, support was added for RESTful web service consuming operators. The abstract class `RestConsumerOp` was added that contain support for submitting REST API requests and parsing the resulting JSON return values. `RestConsumerOp` also showcases the pending derivation calculation abilities of TMS, as the REST API calls are made asynchronously and update the table where they are used when complete. Upon completion, other derived
+values that are dependent on the results of the RESTful calls are calculated automatically.
 
 As an example, `StockTickerOp`, which is in `org.ms.api.utils`, implements a stock ticker operator which uses the Google Finance RESTful API `http://finance.google.com/finance/info`. This allows a user to set a column derivation to `ticker(col 1)`. The response is to fill the derived column with the current stock prices for the ticker symbols found in `col 1`.
 
