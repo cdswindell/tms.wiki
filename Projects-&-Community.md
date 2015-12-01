@@ -68,7 +68,6 @@ Work began on the Java implementation of TMS in early November, 2014. It was "re
 ## Future Development Plans
 There are three major development goals for the near term:
 * Develop complete [Javadoc](http://cdswindell.github.io/tms/doc/) for all existing APIs
-* Basic GUI/Visualizer to help demonstrate functionality
 * Basic Web Server functionality to simplify inclusion in SaaS applications
 
 Longer-term development goals include:
