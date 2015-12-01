@@ -11,7 +11,10 @@ connect with us via Skype, Github, or Email.
 
 ## Current Status
 Check here to see the current development status and where resources are being focused. This information will be updated as appropriate.
-
+***
+In November, 2015, a basic web visualizer was implemented using PrimeFaces and JSF 2.2. Development was done using the WildFly application server, V9.02.
+***
+In November, 2015, support was added for Python/Jython integration. It is now possible to code TMS functions as Groovy classes and use them as operators in TMS derivations. Also, Cell transformers and validators can be implemented in J/Python. See the [TableContext Javadoc](http://cdswindell.github.io/tms/doc/index.html?org/tms/api/TableContext.html) for specifics on the supported operations.
 ***
 In November, 2015, support was added for RESTful web service consuming operators. The abstract class `RestConsumerOp` was added that contain support for submitting REST API requests and parsing the resulting JSON return values. `RestConsumerOp` also showcases the pending derivation calculation abilities of TMS, as the REST API calls are made asynchronously and update the table where they are used when complete. Upon completion, other derived
 values that are dependent on the results of the RESTful calls are calculated automatically.
