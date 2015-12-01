@@ -12,6 +12,8 @@ connect with us via Skype, Github, or Email.
 ## Current Status
 Check here to see the current development status and where resources are being focused. This information will be updated as appropriate.
 ***
+In December, 2015, implemented periodic derivation recalculation (scheduled derivations that automatically recalculate periodically).
+***
 In November, 2015, a basic web visualizer was implemented using PrimeFaces and JSF 2.2. Development was done using the WildFly application server, V9.02.
 ***
 In November, 2015, support was added for Python/Jython integration. It is now possible to code TMS functions as Groovy classes and use them as operators in TMS derivations. Also, Cell transformers and validators can be implemented in J/Python. See the [TableContext Javadoc](http://cdswindell.github.io/tms/doc/index.html?org/tms/api/TableContext.html) for specifics on the supported operations.
@@ -71,4 +73,4 @@ There are three major development goals for the near term:
 * Basic Web Server functionality to simplify inclusion in SaaS applications
 
 Longer-term development goals include:
-* Develop support for polling operators that periodically refresh
+* implementation of advanced regression and modeling methodologies
