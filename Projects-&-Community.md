@@ -12,6 +12,8 @@ connect with us via Skype, Github, or Email.
 ## Current Status
 Check here to see the current development status and where resources are being focused. This information will be updated as appropriate.
 ***
+In December, 2015, implemented a new table type, `LogsTable`, that allows text log files with a fixed format to be manipulated as tables. Similar to `RDBMSTable`, the table rows, columns, and cells that contain the log file data are write-protected, but other table rows and columns can be added, and derived rows, columns, and cells can be created that use the log data as input.
+***
 In December, 2015, implemented periodic derivation recalculation (scheduled derivations that automatically recalculate periodically).
 ***
 In November, 2015, a basic web visualizer was implemented using PrimeFaces and JSF 2.2. Development was done using the WildFly application server, V9.02.
