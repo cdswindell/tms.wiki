@@ -1,16 +1,20 @@
-The TMS software is being released to the open source community to help others build powerful table-based applications. We are proud to help develop tools and frameworks that allow others to focus on their application content and building software to help real people to real work.
+The Consumable Data software is being released to the open source community to help others build powerful table-based applications. We are proud to help develop tools and frameworks that allow others to focus on their application content and building software to help real people to real work.
 
 ## Contributing
 To get involved, share your ideas, and collaborate with us, head to our [[Contact|Talk to us]] page and 
 connect with us via Skype, Github, or Email.
 
-## Improve TMS
+## Improve Consumable Data
 * [[Github Issues|https://github.com/cdswindell/tms/issues]] - report bugs and make feature requests
 * Chat with us on Skype or Email, see our [[Contact|Talk to us]] page for details
-* [[TMS wiki|https://github.com/cdswindell/tms/wiki]] - fork it to contribute tips, use cases, and documentation
+* [[Consumable Data Wiki|https://github.com/cdswindell/tms/wiki]] - fork it to contribute tips, use cases, and documentation
 
 ## Current Status
 Check here to see the current development status and where resources are being focused. This information will be updated as appropriate.
+***
+In March, 2016, Moving Statistics were added, e.g., moving average, moving median, moving maximum, etc. An arbitrary window size is specified that defines the number of samples to use in the statistic calculation.
+***
+In March, 2016, Time Series derivations were introduced. Time Series are row/column derivations that add a new column/row to the table at a scheduled interval and then perform their calculation in those new cells. Typical applications include monitoring security prices throughout the day and taking periodic instrument readings, like temperature.
 ***
 In December, 2015, implemented a new table type, `LogsTable`, that allows text log files with a fixed format to be manipulated as tables. Similar to `RDBMSTable`, the table rows, columns, and cells that contain the log file data are write-protected, but other table rows and columns can be added, and derived rows, columns, and cells can be created that use the log data as input.
 ***
