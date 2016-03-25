@@ -16,6 +16,8 @@ In March, 2016, Moving Statistics were added, e.g., moving average, moving media
 ***
 In March, 2016, Time Series derivations were introduced. Time Series are row/column derivations that add a new column/row to the table at a scheduled interval and then perform their calculation in those new cells. Typical applications include monitoring security prices throughout the day and taking periodic instrument readings, like temperature.
 ***
+In February, 2016, support was added for the @RegisterOp annotation. When applied to a Java class, this annotation makes all non-void public methods available as nibbles (functions) that can be used in derivation expressions. This allows developers to leverage the code they write to support their custom objects directly within Consumable Data rather than have to write extra code to make them available. The annotation can also be applied to constructors to allow objects to be created from derivations, and can be applied to methods to specify if the method should be called synchronously or asynchronously.
+***
 In December, 2015, implemented a new table type, `LogsTable`, that allows text log files with a fixed format to be manipulated as tables. Similar to `RDBMSTable`, the table rows, columns, and cells that contain the log file data are write-protected, but other table rows and columns can be added, and derived rows, columns, and cells can be created that use the log data as input.
 ***
 In December, 2015, implemented periodic derivation recalculation (scheduled derivations that automatically recalculate periodically).
