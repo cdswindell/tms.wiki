@@ -1,4 +1,4 @@
-Consumable Data provides over 300 general math, comparison, logical, trigonometric, statistical, and regression functions, including:
+Consumable Data provides over 300 general math, comparison, logical, trigonometric, statistical, and regression _nibbles_, including:
 * **Operators**: +, -, *, /, ^ (power), % (percent)
 * **Comparison**: =, !=, >, <, >=, <=, isEven, isOdd, isNumber, isLogical, isError, isNull
 * **Logical**: &&, ||, IF, XOR, NOT, IF
