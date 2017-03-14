@@ -12,6 +12,12 @@ connect with us via Skype, Github, or Email.
 ## Current Status
 Check here to see the current development status and where resources are being focused. This information will be updated as appropriate.
 ***
+In March, 2017, Excel Tables were added. An Excel Table allows a sheet in an Excel workbook to be wrapped by a Consumable Data table. New rows and columns can be added, and derivations can be created that refer to the Excel rows and columns.
+***
+In December, 2016, Filtered Tables were added. A filtered table allows a table subset to be operated on as if it were a real, live table itself.
+
+Also, JSON support was enhanced. Table rows and columns can now be filled from a JSON object, and JSON objects can be created from individual rows and columns.
+***
 In March, 2016, Moving Statistics were added, e.g., moving average, moving median, moving maximum, etc. An arbitrary window size is specified that defines the number of samples to use in the statistic calculation.
 ***
 In March, 2016, Time Series derivations were introduced. Time Series are row/column derivations that add a new column/row to the table at a scheduled interval and then perform their calculation in those new cells. Typical applications include monitoring security prices throughout the day and taking periodic instrument readings, like temperature.
