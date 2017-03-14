@@ -18,6 +18,8 @@ In December, 2016, Filtered Tables were added. A filtered table allows a table s
 
 Also, JSON support was enhanced. Table rows and columns can now be filled from a JSON object, and JSON objects can be created from individual rows and columns.
 ***
+In November, 2016, ported the Java 8 codebase to Java 7.
+***
 In March, 2016, Moving Statistics were added, e.g., moving average, moving median, moving maximum, etc. An arbitrary window size is specified that defines the number of samples to use in the statistic calculation.
 ***
 In March, 2016, Time Series derivations were introduced. Time Series are row/column derivations that add a new column/row to the table at a scheduled interval and then perform their calculation in those new cells. Typical applications include monitoring security prices throughout the day and taking periodic instrument readings, like temperature.
