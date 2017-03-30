@@ -12,7 +12,7 @@ connect with us via Skype, Github, or Email.
 ## Current Status
 Check here to see the current development status and where resources are being focused. This information will be updated as appropriate.
 ***
-In March, 2017, support for SalesForce was added. This was accomplished by supporting the Reliersoft (reliersoft.com) SalesForce JDBC driver.
+In March, 2017, support for SalesForce was added. This was accomplished by supporting the Reliersoft ([[reliersoft.com|http://reliersoft.com]]) SalesForce JDBC driver.
 ***
 In March, 2017, REST API support was added that allows remote systems to _push_ data into table cells.
 ***
