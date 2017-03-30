@@ -12,6 +12,10 @@ connect with us via Skype, Github, or Email.
 ## Current Status
 Check here to see the current development status and where resources are being focused. This information will be updated as appropriate.
 ***
+In March, 2017, support for SalesForce was added. This was accomplished by supporting the Reliersoft (reliersoft.com) SalesForce JDBC driver.
+***
+In March, 2017, REST API support was added that allows remote systems to _push_ data into table cells.
+***
 In March, 2017, Excel Tables were added. An Excel Table allows a sheet in an Excel workbook to be wrapped by a Consumable Data table. New rows and columns can be added, and derivations can be created that refer to the Excel rows and columns.
 ***
 In December, 2016, Filtered Tables were added. A filtered table allows a table subset to be operated on as if it were a real, live table itself.
