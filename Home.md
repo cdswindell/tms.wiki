@@ -6,7 +6,7 @@ This wiki is the main source of documentation for **developers** working with (o
 the Consumable Data project. If this is your first time hearing about us, we recommend starting with the [[About Consumable Data]] link below. Those interested in the Consumable Data API Javadoc can check [here](http://cdswindell.github.io/tms/doc/). For an overview of built-in nibbles, check [[here|Builtin Nibbles (Operators & Functions)]].
 
 ##  **Quick Navigation**
-|About<br>Consumable Data| Project &<br>Community| Technical<br>Documentation|
+|About<br>Consumable Data| Projects &<br>Community| Technical<br>Documentation|
 |:------:|:-----------:|:--------------:|
 |![Help](https://cloud.githubusercontent.com/assets/9936740/6353725/11275e58-bc19-11e4-8ceb-5c726553e570.png)|![Users](https://cloud.githubusercontent.com/assets/9936740/6353742/29791532-bc19-11e4-9843-b7377c7c1cf9.png)|![Tools](https://cloud.githubusercontent.com/assets/9936740/6353730/1c200f26-bc19-11e4-8ecf-7cdf520864bf.png)|
 |[[About Consumable Data]]|[[Projects & Community]]|[[Documentation]]|
