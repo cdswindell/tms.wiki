@@ -44,7 +44,7 @@ Consumable Data is a Java rewrite and object-oriented expansion of the C-based T
 Going further back in time, the TMS work at MSI was based on the Prophet
 software developed by BBN under contract to the NIH in the 1980's. Prophet provided life science researchers with software to build spreadsheets and graphs years before the introduction of VisiCalc, and decades before Microsoft Excel entered the market. But in that Prophet only ran on a DEC System 10 (a computer that took more space than an average house to contain), and used Tektronix 4010 storage tube terminals for input and output, the software never became a commercial success...
 
-That said, some of the concepts Prophet brought to the table, like table-based application development, interactive data analysis, make graph from table capability, real-time summary statistics, programatic extensibility, and modeling of real-world objects (like molecules), were groundbreaking.
+That said, many of the concepts Prophet brought to the table, like table-based application development, interactive data analysis, make graph from table capability, real-time summary statistics, programatic extensibility, and modeling of real-world objects (like molecules), were groundbreaking.
 
 ## Acknowledgements
 I would like to thank [Harold Perry](http://www.linkedin.com/pub/harold-perry/0/341/9a5), who introduced me to the Prophet project and remains a dear friend, and the folks behind the [NIH Prophet project](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC338184/) for providing me with the inspiration for the concept of `derived columns` and the overall paradigm of table-based applications. 
