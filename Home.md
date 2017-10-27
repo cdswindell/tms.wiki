@@ -1,4 +1,4 @@
-Welcome to **Consumable Data** - the open-source, what-if analysis and table management framework that adds enhanced enhanced spreadsheet behavior to your applications. Consumable Data provides a rich, infinitely customizable framework for exploring data in a familiar tabular environment. 
+Welcome to **Consumable Data** - the open-source, data-centric, what-if analysis framework that adds enhanced enhanced spreadsheet behavior to your applications. Consumable Data provides a rich, infinitely customizable framework for exploring data in a familiar tabular environment. 
 
 Table cells can contain anything (e.g., any valid Java object), unlike Excel, which is limited to numbers, strings, and dates. Functions of your own design, called **nibbles**, that operate on your data, are registered, allowing columns, rows, **and** cells to be derived using your custom algorithms. Derivations take the form of simple algebraic expressions, and can use any of the over 300 nibbles built into the framework. Nibbles can operate synchronously or asynchronously. As such, Consumable Data is a framework for ad hoc analysis of complex data. 
 
