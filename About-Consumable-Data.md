@@ -36,7 +36,7 @@ Consumable Data differs from spreadsheets in several important ways:
 * Cell validators (and transformers) can be defined to help ensure data integrity,
 * Event listeners are supported and can be registered on tables, rows, columns, and cells.
 
-Over 300 general math, comparison, logical, trigonometric, statistical, and regression operators are provided; click [[here|Builtin Operators & Functions]] for the complete list. Note that new operators and functions are added on a frequent basis.
+Over 300 general math, comparison, logical, trigonometric, statistical, and regression operators are provided; click [here](https://github.com/cdswindell/tms/wiki/Builtin-Nibbles-(Operators-&-Functions)) for the complete list. Note that new operators and functions are added on a frequent basis.
 
 ## History
 Consumable Data is a Java rewrite and object-oriented expansion of the C-based TMS Tables subsystem that was a key engine in the Molecular Simulations Ceris<sup>2</sup> Molecular Modeling, and [QSAR Workbench](http://accelrys.com/products/qsar-workbench/index.html) software. It provided a framework to develop several table-based applications that generated millions of dollars of revenue for the company, and provided the key data structures used to manage the atoms and bonds tables for molecule objects.
