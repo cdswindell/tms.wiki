@@ -3,7 +3,7 @@ Welcome to **Consumable Data** - the open-source, data-centric, what-if analysis
 Table cells can contain anything (e.g., any valid Java object), unlike Excel, which is limited to numbers, strings, and dates. Functions of your own design, called **nibbles**, that operate on your data, are registered, allowing columns, rows, **and** cells to be derived using your custom algorithms. Derivations take the form of simple algebraic expressions, and can use any of the over 300 nibbles built into the framework. Nibbles can operate synchronously or asynchronously. As such, Consumable Data is a framework for ad hoc analysis of complex data. 
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) 
-the Consumable Data project. If this is your first time hearing about us, we recommend starting with the [[About Consumable Data]] link below. Those interested in the Consumable Data API Javadoc can check [here](http://cdswindell.github.io/tms/doc/). For an overview of built-in nibbles, check [[here|Builtin Nibbles (Operators & Functions)]].
+the Consumable Data project. If this is your first time hearing about us, we recommend starting with the [[About Consumable Data]] link below. Those interested in the Consumable Data API Javadoc can check [here](http://cdswindell.github.io/tms/doc/). For an overview of built-in nibbles, check [here](https://github.com/cdswindell/tms/wiki/Builtin-Nibbles-(Operators-&-Functions)).
 
 ##  **Quick Navigation**
 |About<br>Consumable Data| Project &<br>Community| Technical<br>Documentation|
